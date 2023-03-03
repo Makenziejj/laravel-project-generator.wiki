@@ -1,1 +1,1 @@
-Welcome to the laravel-project-generator wiki!
+Welcome to the laravel-project-generator fot telegram
